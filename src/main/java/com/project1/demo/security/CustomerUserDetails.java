@@ -1,13 +1,13 @@
-package security;
+package com.project1.demo.security;
 
 
-import entity.User;
+import com.project1.demo.entity.User;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
-import repositories.UserRepository;
+import com.project1.demo.repositories.UserRepository;
 
 import java.util.Collections;
 

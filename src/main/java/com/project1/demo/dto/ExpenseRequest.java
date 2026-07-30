@@ -1,4 +1,4 @@
-package dto;
+package com.project1.demo.dto;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -8,6 +8,6 @@ import java.time.LocalDate;
 public class ExpenseRequest {
     private String title;
     private Double amount;
-    private String Category;
+    private String category;
     private LocalDate date;
 }

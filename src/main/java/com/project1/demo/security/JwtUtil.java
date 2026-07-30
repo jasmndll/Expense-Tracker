@@ -1,4 +1,4 @@
-package security;
+package com.project1.demo.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
@@ -31,9 +31,9 @@ public class JwtUtil {
     public String extractUsername(String token){
         return parseClaims(token).getSubject();
     }
-    public boolean isTokenValid(String token, UserDetails userDetails){
+    public boolean isTokenValid(String token, UserDetails userDetails) {
         String username = extractUsername(token);
-        return username.equals(userDetails.getUsername()) && !isExpired(token);
+        return username.equalsIgnoreCase(userDetails.getUsername()) && !isExpired(token);
     }
     private boolean isExpired(String token){
         return parseClaims(token).getExpiration().before(new Date());

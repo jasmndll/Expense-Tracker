@@ -1,6 +1,6 @@
-package repositories;
+package com.project1.demo.repositories;
 
-import entity.User;
+import com.project1.demo.entity.User;
 import java.util.Optional;
 import org.springframework.data.jpa.repository.JpaRepository;
 
